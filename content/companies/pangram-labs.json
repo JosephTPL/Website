@@ -4,23 +4,23 @@
   "status": "Published",
   "sector": "Other / Diversified",
   "summary": "Pangram Labs develops tools intended to identify AI-generated writing.",
-  "overview": "<p>Pangram Labs develops AI-detection software for text and images. Its July 2026 financing was intended to improve text-detection accuracy and expand the product into other media, beginning with images.</p>",
-  "as_of": "2026-09-25",
+  "overview": "<p>Pangram Labs develops AI-detection software for text and images and is expanding into video detection.</p>",
+  "as_of": "2026-12-03",
   "facts": [
     {
       "label": "Latest financing",
-      "value": "July 2026: $9M financing",
-      "note": "Pangram Labs announced $9 million in funding; its valuation was not disclosed.",
-      "source": "https://siliconangle.com/2026/07/29/pangram-labs-raises-9m-launch-accurate-ai-detection-text-images/"
+      "value": "$50M Series A",
+      "note": "Announced December 3, 2026, led by a16z; valuation undisclosed.",
+      "source": "https://www.pangram.com/blog/series-a"
     }
   ],
   "directory_rank": 64,
   "bull_case": "Demand for provenance and synthetic-content detection can grow with AI-generated media, particularly where customers need low false-positive rates and defensible review workflows.",
   "bear_case": "Detection is an adversarial category: models change quickly, accuracy claims require independent scrutiny and customers may resist automated decisions with meaningful consequences.",
-  "latest_round": "July 2026 financing: $9M; valuation undisclosed",
+  "latest_round": "December 2026: $50M Series A led by a16z; valuation undisclosed",
   "directory_notes": [
     "AI detection",
-    "The opportunity depends on accuracy, trust, and adoption as synthetic media becomes more common; public financing data is limited."
+    "$50M Series A; valuation undisclosed."
   ],
   "intelligence": {
     "kicker": "COMPANY INTELLIGENCE",
@@ -32,7 +32,7 @@
       {
         "value": "Undisclosed",
         "label": "Latest valuation",
-        "note": "Valuation was not announced with the July 2026 financing"
+        "note": "Series A valuation not disclosed"
       },
       {
         "value": "Private",
@@ -45,25 +45,29 @@
         "note": "Company profile"
       },
       {
-        "value": "Sep 2026",
-        "label": "Profile updated",
-        "note": "Editorial review"
+        "value": "$50M",
+        "label": "Latest funding",
+        "note": "Series A, December 2026"
       }
     ],
     "company": [
-      "Pangram Labs builds AI-detection software for text and is expanding the product into images. The company positions accuracy and low false-positive rates as central to its product proposition.",
-      "SiliconANGLE reported a $9M financing led by Menlo Ventures in July 2026, bringing reported total funding to almost $13M. The company did not disclose a valuation."
+      "Pangram Labs builds AI-detection software for text and images and is expanding into video detection. The company positions accuracy and low false-positive rates as central to its product proposition.",
+      "Pangram announced a $50M Series A led by a16z on December 3, 2026. It did not disclose the valuation. Its earlier $9M financing was reported in July 2026."
     ],
     "why_it_matters": "As synthetic media becomes more prevalent, credible detection can become part of editorial, academic and enterprise-control workflows. Pangram's durability depends on independently robust performance as generation models evolve.",
     "changed": [
       {
-        "date": "Sep 2026",
-        "text": "Profile reviewed against available public information."
+        "date": "Jul 2026",
+        "text": "$9M financing reported."
+      },
+      {
+        "date": "Dec 3, 2026",
+        "text": "Announced a $50M Series A led by a16z; valuation undisclosed."
       }
     ],
     "takeaways": [
-      "Pangram is expanding from AI-text detection into image detection.",
-      "The July 2026 $9M financing was reported; no valuation was disclosed.",
+      "Pangram develops text and image detection and is expanding into video.",
+      "The December 2026 $50M Series A was led by a16z; no valuation was disclosed.",
       "No public valuation is asserted without a confirmed priced transaction.",
       "The next useful evidence will be product adoption, financing, and operating disclosure."
     ],
@@ -82,6 +86,10 @@
       ]
     ],
     "sources": [
+      {
+        "label": "Pangram: Series A announcement",
+        "url": "https://www.pangram.com/blog/series-a"
+      },
       {
         "label": "SiliconANGLE: Pangram Labs $9M financing",
         "url": "https://siliconangle.com/2026/07/29/pangram-labs-raises-9m-launch-accurate-ai-detection-text-images/"

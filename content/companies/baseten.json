@@ -5,22 +5,22 @@
   "sector": "Other / Diversified",
   "summary": "Baseten provides production infrastructure for deploying, scaling, and operating AI models and inference workloads.",
   "overview": "<p>Baseten provides production infrastructure for deploying, scaling, and operating AI models and inference workloads.</p>",
-  "as_of": "2026-09-25",
+  "as_of": "2026-12-03",
   "facts": [
     {
       "label": "Latest financing",
-      "value": "$300M Series E at a $5B valuation",
-      "note": "Announced February 2026.",
-      "source": "https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/"
+      "value": "$3B Series G at a $30B valuation",
+      "note": "Announced December 3, 2026, led by Sands Capital and Altimeter Capital. Valuation basis undisclosed.",
+      "source": "https://www.baseten.co/blog/announcing-our-series-g/"
     }
   ],
   "directory_rank": 122,
   "bull_case": "As inference moves from experiments into production, a platform that improves reliability, deployment flexibility and unit economics can become an important layer in the AI stack.",
-  "bear_case": "Model serving is intensely competitive and exposed to GPU supply, cloud-platform economics and customer concentration. A $5B valuation requires durable workload retention, not merely AI demand growth.",
-  "latest_round": "$300M Series E at a $5B valuation (Feb 2026)",
+  "bear_case": "Model serving is intensely competitive and exposed to GPU supply, cloud-platform economics and customer concentration. A $30B valuation requires durable workload retention, not merely AI demand growth.",
+  "latest_round": "December 2026: $3B Series G at a $30B valuation",
   "directory_notes": [
     "AI inference infrastructure",
-    "$5B valuation disclosed in February 2026."
+    "$30B valuation announced in December 2026; valuation basis undisclosed."
   ],
   "intelligence": {
     "kicker": "COMPANY INTELLIGENCE",
@@ -30,9 +30,9 @@
     "description": "Baseten provides production infrastructure for deploying, scaling, and operating AI models and inference workloads.",
     "metrics": [
       {
-        "value": "$5B",
+        "value": "$30B",
         "label": "Latest valuation",
-        "note": "Series E, February 2026"
+        "note": "Series G, December 2026; basis undisclosed"
       },
       {
         "value": "Private",
@@ -45,25 +45,33 @@
         "note": "Company profile"
       },
       {
-        "value": "$300M",
+        "value": "$3B",
         "label": "Latest funding",
-        "note": "Series E, February 2026"
+        "note": "Series G, December 2026"
       }
     ],
     "company": [
       "Baseten provides infrastructure for deploying, scaling and operating AI models in production. Its product is designed for teams that need to serve specialized models with control over performance, reliability and deployment configuration.",
-      "Baseten announced a $300M Series E at a $5B valuation in February 2026. The financing is a useful benchmark for the value investors are assigning to inference infrastructure as AI applications move into production."
+      "Baseten announced a $3B Series G at a $30B valuation on December 3, 2026, led by Sands Capital and Altimeter Capital. It previously announced a $300M Series E at a $5B valuation on January 23, 2026, and a $1.5B Series F in June 2026."
     ],
     "why_it_matters": "Inference infrastructure is a critical layer in the AI stack, where reliability, latency, and cost shape the economics of every application company. Baseten is a useful private-market benchmark for the production-model serving category.",
     "changed": [
       {
-        "date": "Sep 2026",
-        "text": "Raised $300M Series E at a $5B valuation."
+        "date": "Jan 23, 2026",
+        "text": "Announced a $300M Series E at a $5B valuation."
+      },
+      {
+        "date": "Jun 2026",
+        "text": "Announced a $1.5B Series F across two tranches."
+      },
+      {
+        "date": "Dec 3, 2026",
+        "text": "Announced a $3B Series G at a $30B valuation, led by Sands Capital and Altimeter Capital."
       }
     ],
     "takeaways": [
-      "The February 2026 Series E valued Baseten at $5B.",
-      "The company is focused on deploying and operating models in production, not training frontier models.",
+      "The December 2026 Series G valued Baseten at $30B; the valuation basis was not specified.",
+      "Baseten provides infrastructure for inference and training as well as model routing and agent environments.",
       "Inference cost, reliability, workload retention and cloud competition are the central watch items."
     ],
     "quick_facts": [
@@ -81,6 +89,14 @@
       ]
     ],
     "sources": [
+      {
+        "label": "Baseten: Series G announcement",
+        "url": "https://www.baseten.co/blog/announcing-our-series-g/"
+      },
+      {
+        "label": "Baseten: Series F announcement",
+        "url": "https://www.businesswire.com/news/home/20260622645563/en/Baseten-Raises-$1.5-Billion-to-Power-the-Next-Era-of-AI-Inference"
+      },
       {
         "label": "Baseten: Series E announcement",
         "url": "https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/"
