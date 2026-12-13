@@ -1,0 +1,18 @@
+{
+  "slug": "the-breakdown-revolut",
+  "title": "The Breakdown: Revolut",
+  "card_title": "Revolut",
+  "status": "Published",
+  "date": "2026-12-10",
+  "sector": "Fintech",
+  "company": "revolut",
+  "access": "Paid",
+  "summary": "Inside Europe’s largest private tech company.",
+  "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/5935d668-98db-4d0f-8334-f911a1833c24_1731x909.png",
+  "cover_alt": "The Breakdown: Revolut",
+  "body": "<p>Read the full Revolut breakdown on Substack.</p>",
+  "minutes": 24,
+  "original_url": "https://preipomedia.substack.com/p/the-breakdown-revolut",
+  "excerpt": false,
+  "related": ["the-breakdown-stripe", "the-breakdown-substack", "the-breakdown-anthropic"]
+}
