@@ -515,7 +515,7 @@ def landing_markup():
  if all(record and all(record.get(field) for field in popular_card_fields) and article_destination(record) for record in popular_reads):
   popular_section=f'''<section class="landing-popular-latest" aria-labelledby="landing-popular-title"><h2 class="landing-section-label" id="landing-popular-title">Most Popular Research</h2><div>{''.join(popular(record) for record in popular_reads)}</div></section>'''
 
- company_slugs=['spacex','openai','anthropic','stripe','anduril','databricks','bytedance','isomorphic-labs','polymarket','saronic','substack']
+ company_slugs=['spacex','openai','anthropic','stripe','anduril','databricks','bytedance','isomorphic-labs','polymarket','saronic','substack','helsing','higgsfield','revolut']
  company_cards=[]
  for slug in company_slugs:
   company=companies.get(slug)
@@ -525,8 +525,8 @@ def landing_markup():
   company_cards.append(f'<a href="/companies/{E(slug)}/">{logo_markup}<span>{E(company["name"])}</span></a>')
  hero_images=''.join(f'<a class="landing-art-piece" href="{E(article_destination(record))}"{article_link_attributes(record)} aria-label="Read {E(title(record))} on Substack">{image(record)}</a>' for record in (spacex,databricks,saronic) if record)
  readers=[
-  ('Harvard','harvard.edu'),('Citi','citi.com'),('Databricks','databricks.com'),('Princeton','princeton.edu'),
-  ('Intel','intel.com'),('Stanford','stanford.edu'),('Crusoe','crusoe.ai'),('UofT','utoronto.ca'),
+  ('Databricks','databricks.com'),('Citi','citi.com'),('Harvard','harvard.edu'),('Higgsfield','higgsfield.ai'),
+  ('Intel','intel.com'),('Stanford','stanford.edu'),('Princeton','princeton.edu'),('Crusoe','crusoe.ai'),('UofT','utoronto.ca'),
   ('HSBC','hsbc.com'),('Raymond James','raymondjames.com'),('Schonfeld','schonfeld.com'),('Freddie Mac','freddiemac.com'),
   ('Penn','upenn.edu'),('NYU Stern','stern.nyu.edu'),('Sacra','sacra.com')
  ]
