@@ -1,11 +1,14 @@
 {
     "title": "IPO Calender",
     "intro": "The major private companies closest to a public-market decision, separated by what is filed, reported, and still unconfirmed.",
-    "as_of": "November 2, 2026",
+    "as_of": "December 17, 2026",
     "calendar": {
-        "month": "November 2026",
+        "month": "December 2026",
         "year": 2026,
-        "month_number": 11
+        "month_number": 12,
+        "events": [
+            {"company": "Dangote Petroleum Refinery", "date": 1, "status": "Listed · Nigerian Exchange", "source": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corprate_Announcement.pdf"}
+        ]
     },
     "historical_months": [
         {
@@ -93,6 +96,14 @@
                 {"company": "Shein", "date": 1, "exchange": "Hong Kong", "valuation": "$26.3B", "source": "https://www.straitstimes.com/business/shein-shares-slide-as-much-as-10-in-long-awaited-hong-kong-trading-debut"},
                 {"company": "Enflame Technology", "date": 11, "exchange": "Shanghai STAR", "valuation": "$9.1B", "source": "https://ca.marketscreener.com/news/tencent-backed-enflame-to-debut-in-shanghai-on-friday-in-912-million-ipo-ce785bd9df8df72c"},
                 {"company": "National Stock Exchange of India", "date": 24, "exchange": "BSE", "valuation": "$46.3B", "source": "https://www.brecorder.com/news/40441045"}
+            ]
+        },
+        {
+            "month": "November 2026",
+            "year": 2026,
+            "month_number": 11,
+            "events": [
+                {"company": "Anthropic", "date": 19, "exchange": "Nasdaq", "status": "Listed", "valuation_label": "IPO price", "valuation": "$83 per share", "valuation_basis": "public offering price", "source": "https://www.anthropic.com/news/ipo-close"}
             ]
         }
     ],
@@ -210,16 +221,6 @@
                     "status": "Postponed",
                     "note": "Oura said September 29 that it postponed its planned Nasdaq IPO because of market uncertainty. No revised pricing or listing date has been announced.",
                     "source": "https://apnews.com/article/36ae9ef8f167d4fe061204c582f78c51"
-                },
-                {
-                    "company": "Anthropic",
-                    "company_slug": "anthropic",
-                    "sector": "Frontier AI",
-                    "status": "Reported date",
-                    "date": 19,
-                    "note": "Anthropic is reportedly expected to begin trading on Nasdaq on November 19. The company has not confirmed a first-trading date.",
-                    "source": "https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html",
-                    "link": "https://preipomedia.substack.com/p/i-read-anthropics-entire-340-page"
                 }
             ]
         },

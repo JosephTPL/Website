@@ -624,7 +624,7 @@ def ipo_markup():
    if event_key in historical_event_keys:raise ValueError(f'Duplicate historical IPO calendar event: {item["company"]}.')
    historical_event_keys.add(event_key)
  historical.sort(key=lambda record:(int(record['year']),int(record['month_number'])))
- current_record={'month':month,'year':year,'month_number':month_number,'events':[item for item in items if item.get('date')]}
+ current_record={'month':month,'year':year,'month_number':month_number,'events':ipo_calendar['calendar'].get('events',[])+[item for item in items if item.get('date')]}
  future_record={'month':next_month,'year':next_year,'month_number':next_month_number,'events':[]}
  following_record={'month':following_month,'year':following_year,'month_number':following_month_number,'events':[]}
  panels=''.join(month_section(record) for record in historical)+month_section(current_record,current=True)+month_section(future_record,future=True)+month_section(following_record,future=True)
