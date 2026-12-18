@@ -7,21 +7,21 @@
   "overview": "<p>Databricks is a San Francisco-based data and AI company founded by the creators of Apache Spark.</p>",
   "image": "",
   "image_alt": "",
-  "as_of": "2026-09-25",
+  "as_of": "2026-12-16",
   "human_verified_at": "2026-10-05",
   "report": "the-breakdown-databricks",
   "facts": [
     {
       "label": "Latest financing",
-      "value": "$5B strategic round",
-      "note": "Closed August 2026 at a reported $190B valuation.",
-      "source": "https://techcrunch.com/2026/08/13/databricks-wanted-to-raise-1b-investors-wanted-15b-it-settled-on-5b-at-a-190b-valuation/"
+      "value": "$4B strategic round",
+      "note": "Announced December 16, 2026 at a $236B valuation, led by TPG.",
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
     }
   ],
   "directory_rank": 11,
   "bull_case": "Data and AI workloads sit at the center of enterprise software budgets.",
   "bear_case": "Cloud competition and AI infrastructure spending can pressure growth and margins.",
-  "latest_round": "August 2026: $5B strategic financing at $190B",
+  "latest_round": "December 2026: $4B strategic financing at $236B",
   "directory_notes": [
     "Lakehouse adoption",
     "AI product monetization."
@@ -34,22 +34,22 @@
     "description": "Databricks sells a unified platform for data engineering, analytics, machine learning, and enterprise AI. Its strategic question is whether the lakehouse becomes the system of record for the data and context AI agents need.",
     "metrics": [
       {
-        "value": "$190B",
+        "value": "$236B",
         "label": "Latest valuation",
-        "note": "August 2026"
+        "note": "December 2026"
       },
       {
-        "value": "$5B",
+        "value": "$4B",
         "label": "Latest financing",
         "note": "Strategic round"
       },
       {
-        "value": "$7B+",
+        "value": "$8B+",
         "label": "Revenue run-rate",
-        "note": "Company reported, Q2 2026"
+        "note": "Company reported, Q3 2026"
       },
       {
-        "value": ">80%",
+        "value": ">70%",
         "label": "Run-rate growth",
         "note": "Year over year"
       }
@@ -79,11 +79,15 @@
       {
         "date": "Aug 2026",
         "text": "Closed a $5B strategic round at $190B and reported revenue run-rate above $7B."
+      },
+      {
+        "date": "Dec 2026",
+        "text": "Announced $4B in strategic funding at a $236B valuation and revenue run-rate above $8B."
       }
     ],
     "takeaways": [
       "The valuation rests on proving its data platform is central to enterprise AI deployment, not merely analytics.",
-      "A $7B-plus run-rate gives Databricks unusual scale for a private software company.",
+      "An $8B-plus run-rate gives Databricks unusual scale for a private software company.",
       "Lakebase, Genie, and Unity AI Gateway move it closer to workflows where AI value is captured.",
       "Risks include premium valuation, cloud-platform dependency, and competition from Snowflake, hyperscalers, and specialists."
     ],
@@ -114,6 +118,10 @@
       ]
     ],
     "sources": [
+      {
+        "label": "Databricks: December funding announcement",
+        "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+      },
       {
         "label": "TechCrunch: $5B financing report",
         "url": "https://techcrunch.com/2026/08/13/databricks-wanted-to-raise-1b-investors-wanted-15b-it-settled-on-5b-at-a-190b-valuation/"

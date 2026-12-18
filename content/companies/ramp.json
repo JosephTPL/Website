@@ -5,22 +5,22 @@
   "sector": "Financial Services & Digital Assets",
   "summary": "Ramp provides corporate cards and finance-operations software for spend, payables, travel, and procurement.",
   "overview": "<p>Ramp combines payments, expense management, accounts payable, procurement, and automation into a finance-operations platform.</p>",
-  "as_of": "2026-09-25",
+  "as_of": "2026-12-16",
   "report": "",
   "facts": [
     {
       "label": "Latest financing",
-      "value": "$750M Series F",
-      "note": "Announced June 2026 at a $44B post-money valuation.",
-      "source": "https://ramp.com/press"
+      "value": "$3B primary financing",
+      "note": "Announced December 16, 2026 at a $78B valuation, led by Coatue.",
+      "source": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
     }
   ],
   "directory_rank": 15,
   "bull_case": "Ramp can turn finance automation into a durable operating system for the CFO, expanding beyond corporate cards.",
   "bear_case": "A premium valuation, competition, and reliance on payments economics leave little room for execution mistakes.",
-  "latest_round": "June 2026: $750M Series F at $44B",
+  "latest_round": "December 2026: $3B primary financing at $78B",
   "directory_notes": [
-    "$1B+ annualized revenue and positive free cash flow, per company announcement",
+    "$2.5B+ annualized revenue and positive cash flow, per company announcement",
     "AI agents, enterprise adoption, and payments economics."
   ],
   "intelligence": {
@@ -31,29 +31,29 @@
     "description": "Ramp sells a finance-operations platform that combines corporate cards, expense management, bill payment, procurement, travel, and automation. The strategic question is whether the platform becomes an embedded workflow system rather than a bundle of spend tools.",
     "metrics": [
       {
-        "value": "$44B",
+        "value": "$78B",
         "label": "Latest valuation",
-        "note": "June 2026 post-money"
+        "note": "December 2026"
       },
       {
-        "value": "$750M",
+        "value": "$3B",
         "label": "Latest financing",
-        "note": "Series F"
+        "note": "Primary financing"
       },
       {
-        "value": "$1B+",
+        "value": "$2.5B+",
         "label": "Annualized revenue",
         "note": "Company reported"
       },
       {
         "value": "Positive",
-        "label": "Free cash flow",
+        "label": "Cash flow",
         "note": "Company reported"
       }
     ],
     "company": [
       "Ramp began with corporate cards and spend controls, then expanded into bill pay, procurement, travel, accounting integrations, and AI-assisted finance workflows. Its pitch is a unified system that gives finance teams more control over each dollar and less manual work around it.",
-      "The June 2026 Series F followed a fast step-up in private-market valuation. Ramp said the capital would support further investment in AI-powered financial operations, while its disclosed annualized revenue and free-cash-flow status make it one of the more mature software-led fintechs in the private market."
+      "Ramp announced $3 billion in primary financing at a $78 billion valuation in December 2026. The company said the capital would support investment in its financial platform and AI products."
     ],
     "why_it_matters": "Ramp is a useful read-through on whether the next generation of fintech winners capture a broad finance workflow or remain dependent on interchange and card spend. It competes for budgets with legacy expense tools, payments companies, ERPs, and newer AI finance products.",
     "changed": [
@@ -68,12 +68,16 @@
       {
         "date": "Jun 2026",
         "text": "Announced a $750M Series F at a $44B valuation and said annualized revenue had exceeded $1B."
+      },
+      {
+        "date": "Dec 2026",
+        "text": "Announced $3B in primary funding at a $78B valuation, led by Coatue."
       }
     ],
     "takeaways": [
       "Ramp's real opportunity is the finance operating system, not simply the corporate card.",
-      "The $44B valuation assumes automation can expand revenue per customer while keeping payments economics attractive.",
-      "Reported positive free cash flow distinguishes Ramp from many high-valuation private software companies.",
+      "The $78B valuation assumes automation can expand revenue per customer while keeping payments economics attractive.",
+      "Ramp reported positive cash flow in its December announcement.",
       "Competition from incumbents, payments platforms, and AI-native workflow tools is the core commercial risk."
     ],
     "quick_facts": [
@@ -103,6 +107,10 @@
       ]
     ],
     "sources": [
+      {
+        "label": "Ramp: December 2026 financing announcement",
+        "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+      },
       {
         "label": "Ramp press room",
         "url": "https://ramp.com/press"

@@ -5,26 +5,26 @@
   "sector": "Other / Diversified",
   "summary": "Cyera sells data-security software that finds and protects sensitive data across companies' cloud systems and AI tools.",
   "overview": "<p>Cyera provides a data security platform that discovers sensitive data, controls who and what can access it, and governs how AI systems use it.</p>",
-  "as_of": "2026-09-29",
+  "as_of": "2026-12-16",
   "report": "",
   "facts": [
     {
       "label": "Latest valuation",
-      "value": "$12B",
-      "note": "June 2026 financing.",
-      "source": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era"
+      "value": "$20B",
+      "note": "December 2026 Series H.",
+      "source": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
     },
     {
       "label": "Latest financing",
-      "value": "$600M",
-      "note": "Led by Evolution Equity Partners.",
-      "source": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era"
+      "value": "$1B Series H",
+      "note": "Led by Cyberstarts.",
+      "source": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
     }
   ],
   "directory_rank": 28,
   "bull_case": "As companies deploy AI on their own data, controlling what those systems can see becomes essential, and Cyera is an early leader.",
   "bear_case": "Large security platforms such as Microsoft, Palo Alto Networks and CrowdStrike can bundle similar features.",
-  "latest_round": "June 2026: $600M at $12B",
+  "latest_round": "December 2026: $1B Series H at $20B",
   "directory_notes": [
     "AI data-governance adoption.",
     "Competition from bundled security platforms."
@@ -37,14 +37,14 @@
     "description": "Cyera provides a data security platform that discovers sensitive data, controls who and what can access it, and governs how AI systems use it.",
     "metrics": [
       {
-        "value": "$12B",
+        "value": "$20B",
         "label": "Latest valuation",
-        "note": "June 2026 financing"
+        "note": "December 2026 Series H"
       },
       {
-        "value": "$600M",
+        "value": "$1B",
         "label": "Latest funding",
-        "note": "Led by Evolution Equity Partners"
+        "note": "Series H, led by Cyberstarts"
       },
       {
         "value": "$2B+",
@@ -59,7 +59,7 @@
     ],
     "company": [
       "Cyera was founded in 2021 by Yotam Segev and Tamar Bar-Ilan, veterans of Israeli military cyber units. Its platform maps where sensitive data lives across cloud and on-premises systems and controls access to it, and it now positions that as the trust layer for enterprise AI.",
-      "In June 2026 Cyera raised $600 million at a $12 billion valuation, led by Evolution Equity Partners with Temasek and existing backers including Accel, Blackstone and Coatue. The company says annual recurring revenue has tripled three years in a row, and it has made five acquisitions."
+      "In December 2026 Cyera announced a $1 billion Series H at a $20 billion valuation, led by Cyberstarts. It previously raised $600 million at a $12 billion valuation in June."
     ],
     "why_it_matters": "Cyera shows how AI adoption is creating new security spending around data access, and it is one of the fastest-rising private cybersecurity companies.",
     "changed": [
@@ -74,10 +74,14 @@
       {
         "date": "Jun 2026",
         "text": "A $600M round led by Evolution Equity Partners values it at $12B."
+      },
+      {
+        "date": "Dec 2026",
+        "text": "Announced a $1B Series H at a $20B valuation, led by Cyberstarts."
       }
     ],
     "takeaways": [
-      "The valuation doubled in a year.",
+      "The valuation rose from $12B in June to $20B in December 2026.",
       "AI data governance is a new and fast-growing budget line.",
       "Acquisitions are broadening the platform.",
       "Reported revenue multiples are high, so growth needs to continue."
@@ -109,6 +113,10 @@
       ]
     ],
     "sources": [
+      {
+        "label": "Cyera: December 2026 Series H announcement",
+        "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+      },
       {
         "label": "Cyera: $600M at $12B valuation",
         "url": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era"
