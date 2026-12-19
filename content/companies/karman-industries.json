@@ -1,0 +1,39 @@
+{
+  "slug": "karman-industries",
+  "name": "Karman Industries",
+  "status": "Draft",
+  "sector": "Energy, Climate & Industrial",
+  "summary": "Karman Industries develops thermal and power infrastructure for AI data centers. It announced a $320 million Series B at a $1.6 billion post-money valuation on December 11, 2026.",
+  "overview": "<p>Karman Industries develops thermal and power infrastructure for AI data centers.</p>",
+  "as_of": "2026-12-11",
+  "facts": [
+    {
+      "label": "Latest financing",
+      "value": "$320M Series B",
+      "note": "Co-led by Interlagos and Riot Ventures at a $1.6B post-money valuation.",
+      "source": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html"
+    }
+  ],
+  "latest_round": "December 2026: $320M Series B at $1.6B post-money",
+  "directory_notes": ["AI data center infrastructure"],
+  "bull_case": "Growing AI data center demand could increase demand for thermal infrastructure.",
+  "bear_case": "Commercial deployment and manufacturing scale require execution.",
+  "intelligence": {
+    "kicker": "COMPANY INTELLIGENCE",
+    "location": "California",
+    "status": "Private",
+    "description": "Karman develops thermal and power infrastructure for AI data centers.",
+    "metrics": [
+      {"value": "$1.6B", "label": "Latest valuation", "note": "December 2026 post-money"},
+      {"value": "$320M", "label": "Latest round", "note": "Series B announced December 2026"}
+    ],
+    "company": ["Karman Industries develops thermal and power infrastructure for AI data centers. The company announced a $320 million Series B co-led by Interlagos and Riot Ventures."],
+    "why_it_matters": "Thermal management is an important component of data center infrastructure.",
+    "changed": [{"date": "Dec 2026", "text": "Announced $320M Series B at a $1.6B post-money valuation."}],
+    "takeaways": ["Interlagos and Riot Ventures co-led the Series B.", "The announced post-money valuation was $1.6B."],
+    "quick_facts": [["Focus", "Data center thermal infrastructure"], ["Public status", "Private"]],
+    "sources": [{"label": "Karman Industries: Series B announcement", "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html"}]
+  },
+  "company_status": "private",
+  "website": "https://karmanindustries.com"
+}
