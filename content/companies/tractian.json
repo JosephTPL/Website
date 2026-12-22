@@ -1,0 +1,48 @@
+{
+  "slug": "tractian",
+  "name": "Tractian",
+  "status": "Draft",
+  "sector": "Energy, Climate & Industrial",
+  "summary": "Tractian develops industrial monitoring software and sensors. It announced additional Series D investment from Qatar Investment Authority at a $1.4 billion valuation in December 2026.",
+  "overview": "<p>Tractian develops technology for monitoring and maintaining industrial equipment.</p>",
+  "as_of": "2026-12-21",
+  "facts": [
+    {
+      "label": "Latest financing",
+      "value": "Series D extension; amount undisclosed",
+      "note": "Qatar Investment Authority invested at a $1.4B valuation. Tractian previously announced a $130M Series D in October 2026.",
+      "source": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html"
+    },
+    {
+      "label": "Earlier Series D",
+      "value": "$130M",
+      "note": "Announced October 2026; led by Sapphire Ventures and co-led by M&G's Catalyst.",
+      "source": "https://www.prnewswire.com/news-releases/tractians-130m-series-d-values-the-company-at-1-4b-to-scale-physical-ai-for-asset-heavy-industries-302917313.html"
+    }
+  ],
+  "latest_round": "December 2026: Series D extension at $1.4B; amount undisclosed",
+  "directory_notes": ["Industrial equipment monitoring"],
+  "bull_case": "Manufacturers and infrastructure operators may invest in reducing equipment downtime.",
+  "bear_case": "Adoption depends on delivering measurable value in complex industrial environments.",
+  "intelligence": {
+    "kicker": "COMPANY INTELLIGENCE",
+    "location": "Atlanta, Georgia",
+    "status": "Private",
+    "description": "Tractian develops industrial monitoring and maintenance technology.",
+    "metrics": [
+      {"value": "$1.4B", "label": "Latest valuation", "note": "December 2026 Series D extension"},
+      {"value": "Undisclosed", "label": "Latest investment", "note": "QIA Series D extension"}
+    ],
+    "company": ["Tractian develops sensors and software to monitor industrial machinery. Qatar Investment Authority joined its Series D at a $1.4 billion valuation in December 2026."],
+    "why_it_matters": "Industrial equipment monitoring can support maintenance decisions in asset-heavy businesses.",
+    "changed": [{"date": "Dec 2026", "text": "Announced additional Series D funding from QIA at a $1.4B valuation; the amount was not disclosed."}],
+    "takeaways": ["QIA joined the Series D at a $1.4B valuation.", "The additional investment amount was not disclosed."],
+    "quick_facts": [["Focus", "Industrial equipment monitoring"], ["Public status", "Private"]],
+    "sources": [
+      {"label": "Tractian: QIA investment", "url": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html"},
+      {"label": "Tractian: Series D announcement", "url": "https://www.prnewswire.com/news-releases/tractians-130m-series-d-values-the-company-at-1-4b-to-scale-physical-ai-for-asset-heavy-industries-302917313.html"}
+    ]
+  },
+  "company_status": "private",
+  "website": "https://tractian.com"
+}
