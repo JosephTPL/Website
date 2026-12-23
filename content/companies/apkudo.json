@@ -1,0 +1,29 @@
+{
+  "slug": "apkudo",
+  "name": "Apkudo",
+  "status": "Draft",
+  "sector": "Enterprise Software & Business Services",
+  "summary": "Apkudo provides technology for managing connected devices throughout their lifecycle. It announced $105 million in new financing on December 21, 2026.",
+  "overview": "<p>Apkudo provides a Device Passport platform for the connected-device ecosystem.</p>",
+  "as_of": "2026-12-21",
+  "facts": [{"label": "Latest financing", "value": "$105M", "note": "Anchored by Mitsubishi UFJ Financial Group and Grotech Ventures; valuation not disclosed.", "source": "https://www.prnewswire.co.uk/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972896.html"}],
+  "latest_round": "December 2026: $105M financing; valuation undisclosed",
+  "directory_notes": ["Connected-device lifecycle technology"],
+  "bull_case": "Better device data could support reuse and recovery across the connected-device supply chain.",
+  "bear_case": "Expansion depends on adoption by device manufacturers and service partners.",
+  "intelligence": {
+    "kicker": "COMPANY INTELLIGENCE",
+    "location": "Baltimore, Maryland",
+    "status": "Private",
+    "description": "Apkudo provides a Device Passport platform for the connected-device ecosystem.",
+    "metrics": [{"value": "Undisclosed", "label": "Latest valuation", "note": "December 2026 financing"}, {"value": "$105M", "label": "Latest financing", "note": "Announced December 2026"}],
+    "company": ["Apkudo develops device lifecycle technology and operates the Device Passport platform. It announced $105 million in financing anchored by MUFG and Grotech Ventures."],
+    "why_it_matters": "Device lifecycle data can inform decisions about reuse and recovery.",
+    "changed": [{"date": "Dec 2026", "text": "Announced $105M in new financing; valuation was not disclosed."}],
+    "takeaways": ["The company announced $105M in new financing.", "The announcement did not disclose a valuation."],
+    "quick_facts": [["Focus", "Connected-device lifecycle"], ["Public status", "Private"]],
+    "sources": [{"label": "Apkudo: financing announcement", "url": "https://www.prnewswire.co.uk/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972896.html"}]
+  },
+  "company_status": "private",
+  "website": "https://apkudo.com"
+}
