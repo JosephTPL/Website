@@ -7,18 +7,18 @@
   "overview": "<p>Anthropic's business case rests on valuable professional use, especially coding and enterprise work. Claude's growth and major technology partnerships support that case, while the company must keep investing heavily in compute and research as competition intensifies.</p>",
   "image": "https://substackcdn.com/image/fetch/$s_!_lS3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb33ff6ae-8a4c-4075-a1f5-edc16bdcd29e_1600x840.jpeg",
   "image_alt": "Anthropic - The Private Ledger",
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-20",
   "human_verified_at": "2026-11-09",
   "report": "the-breakdown-anthropic",
   "facts": [
     {
       "label": "IPO status",
-      "value": "S-1/A filed",
-      "note": "Anthropic filed an amended registration statement on November 2, 2026. The offering price, share count, and listing date remain undisclosed.",
-      "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+      "value": "Public: Nasdaq (ANT)",
+      "note": "Trading began November 19, 2026; the public offering price was $83 per share.",
+      "source": "https://www.anthropic.com/news/ipo-close"
     },
     {
-      "label": "Latest valuation",
+      "label": "Last private valuation",
       "value": "$965 billion",
       "note": "Series H post-money valuation announced May 28, 2026",
       "source": "https://www.anthropic.com/news/series-h"
@@ -87,7 +87,7 @@
   "directory_rank": 1,
   "bull_case": "The S-1/A shows rapidly expanding enterprise adoption, revenue, and operating cash generation, which could support a durable software and services business.",
   "bear_case": "Nearly $895 billion of compute and infrastructure commitments, intense competition, and safety constraints may keep margins and differentiation under pressure.",
-  "latest_round": "May 2026: $65B Series H at $965B valuation",
+  "latest_round": "November 2026: IPO at $83 per share; Nasdaq ticker ANT",
   "directory_notes": [
     "Enterprise AI demand",
     "Model quality and unit economics are the key variables."
@@ -95,7 +95,7 @@
   "intelligence": {
     "kicker": "COMPANY INTELLIGENCE",
     "location": "San Francisco",
-    "status": "S-1/A filed",
+    "status": "Public",
     "logo": "/logos/anthropic.svg",
     "description": "Anthropic develops Claude, an AI assistant and model platform used across consumer, developer, and enterprise workflows.",
     "metrics": [
@@ -115,16 +115,16 @@
         "note": "Aggregate disclosed spend"
       },
       {
-        "value": "S-1/A filed",
+        "value": "Public",
         "label": "IPO status",
-        "note": "Pricing and date not disclosed"
+        "note": "Nasdaq: ANT · listed Nov. 19, 2026"
       }
     ],
     "company": [
       "Anthropic is a public benefit corporation founded in 2021 by former OpenAI leaders. It develops Claude, a family of foundation models and products positioned around reliable, steerable AI for professional and enterprise use.",
       "The commercial story is increasingly tied to coding, knowledge work, and API adoption. Its S-1/A reported $33.2 billion of revenue in the first nine months of 2026, alongside substantial investment and long-dated commitments for compute and infrastructure."
     ],
-    "why_it_matters": "Anthropic's S-1/A makes the trade-off behind frontier AI unusually visible: rapid revenue and enterprise adoption against extraordinary compute obligations. Its demand for cloud capacity, chips, and enterprise software distribution affects Amazon, Google, Microsoft, Nvidia, and the broader AI supply chain, while the eventual IPO will test whether public investors support that capital intensity.",
+    "why_it_matters": "Anthropic's S-1/A makes the trade-off behind frontier AI unusually visible: rapid revenue and enterprise adoption against extraordinary compute obligations. Its Nasdaq listing offers public investors exposure to that capital intensity and its demand for cloud capacity, chips, and enterprise distribution.",
     "changed": [
       {
         "date": "2021",
@@ -141,6 +141,10 @@
       {
         "date": "Nov 2026",
         "text": "Anthropic files an S-1/A for a proposed Nasdaq listing under ANT, disclosing financial results, enterprise adoption, and large compute commitments."
+      },
+      {
+        "date": "Nov 19, 2026",
+        "text": "Anthropic began trading on Nasdaq as ANT after pricing its IPO at $83 per share."
       }
     ],
     "takeaways": [
@@ -148,7 +152,7 @@
       "The company is scaling with unusually deep dependencies on cloud, chips, and hyperscale infrastructure partners.",
       "The S-1/A reports $33.2 billion of nine-month revenue and 11,900+ customers with at least $100,000 of trailing-12-month revenue.",
       "The $895.4 billion disclosed compute and infrastructure commitment makes capital intensity central to the long-term case.",
-      "The IPO registration is public, but a price, share count, valuation, and listing date are still not disclosed."
+      "Anthropic began trading on Nasdaq on November 19, 2026 after an IPO priced at $83 per share."
     ],
     "quick_facts": [
       [
@@ -177,6 +181,7 @@
       ]
     ],
     "sources": [
+      {"label": "Anthropic: IPO closing announcement", "url": "https://www.anthropic.com/news/ipo-close"},
       {
         "label": "Series H announcement",
         "url": "https://www.anthropic.com/news/series-h"
@@ -195,6 +200,6 @@
       }
     ]
   },
-  "company_status": "private",
+  "company_status": "public",
   "website": "https://anthropic.com"
 }

@@ -1,4 +1,7 @@
 company_slug,date,event_type,valuation_usd_b,valuation_basis,amount_raised_usd_b,original_currency,original_value,round_label,source_url,notes,source_checked
+blue-origin,2026-12-07,priced_round,,,,,,Series A (valuation above $140B; raised over $10B),https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a,Exact valuation and financing amount not disclosed; company reported both as lower bounds.,yes
+clickhouse,2026-12-14,priced_round,25,,0.5,,,Series E,https://clickhouse.com/blog/clickhouse-raises-500-million-series-e,Company did not specify valuation basis.,yes
+rogo,2026-12-10,priced_round,3.75,,0.4,,,Series E,https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html,Company did not specify valuation basis.,yes
 databricks,2026-12-16,priced_round,236,,4,,,Strategic funding,https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year,Company announced valuation without specifying basis.,yes
 ramp,2026-12-16,priced_round,78,,3,,,Primary financing,https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html,Company announced valuation without specifying basis.,yes
 cyera,2026-12-16,priced_round,20,,1,,,Series H,https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise,Company announced valuation without specifying basis.,yes

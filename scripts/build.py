@@ -707,6 +707,7 @@ def valuation_chart_markup():
  """Render every company whose CSV history supports a meaningful comparison."""
  series=[]
  for slug,company in companies.items():
+  if company.get('company_status') in ('public','acquired','acquisition_pending'):continue
   events=[{'date':row['date']+'-07-01' if len(row['date'])==4 else row['date']+'-01' if len(row['date'])==7 else row['date'],'label':valuation_date_label(row['date']),'value':('>'+money_b(row['valuation']) if 'ipo target' in row['round_label'].casefold() else money_b(row['valuation'])),'amount':row['valuation'],'round':row['round_label'],'event_type':row['event_type'],'source':row['source_url']} for row in valuations_by_slug.get(slug,[]) if row['valuation'] is not None and row['valuation']>0 and row['date']]
   if len(events)>1:
    series.append({'name':company['name'],'slug':slug,'url':'/companies/'+slug+'/', 'events':events})
