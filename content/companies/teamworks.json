@@ -1,0 +1,29 @@
+{
+  "slug": "teamworks",
+  "name": "Teamworks",
+  "status": "Draft",
+  "sector": "Enterprise Software & Business Services",
+  "summary": "Teamworks provides software and data products to sports organizations. In December 2026, it announced a $390 million growth investment at a valuation above $2.1 billion.",
+  "overview": "<p>Teamworks provides software, data and analytics products for sports organizations.</p>",
+  "as_of": "2026-12-16",
+  "facts": [{"label": "Latest financing", "value": "$390M growth investment", "note": "Led by Hg, with Sixth Street participating; the company reported a valuation above $2.1B.", "source": "https://teamworks.com/en-gb/blog/from-the-whiteboard-to-the-roster"}],
+  "latest_round": "December 2026: $390M growth investment at a valuation above $2.1B",
+  "directory_notes": ["Sports software and analytics"],
+  "bull_case": "Connected software and data tools could become embedded in sports organizations' workflows.",
+  "bear_case": "Growth depends on integration and continued adoption across sports organizations.",
+  "intelligence": {
+    "kicker": "COMPANY INTELLIGENCE",
+    "location": "Durham, North Carolina",
+    "status": "Private",
+    "description": "Teamworks provides software and data products for sports organizations.",
+    "metrics": [{"value": ">$2.1B", "label": "Latest valuation", "note": "December 2026"}, {"value": "$390M", "label": "Latest investment", "note": "Growth financing"}],
+    "company": ["Teamworks provides software and data tools for sports organizations. It announced a $390 million growth investment led by Hg, with Sixth Street participating."],
+    "why_it_matters": "Sports organizations increasingly use software and data across their operations.",
+    "changed": [{"date": "Dec 2026", "text": "Announced a $390M growth investment and the completed acquisition of Synergy's coaching and scouting business."}],
+    "takeaways": ["The company reported a valuation above $2.1B.", "Teamworks completed the acquisition of Synergy's coaching and scouting business."],
+    "quick_facts": [["Focus", "Sports software"], ["Public status", "Private"]],
+    "sources": [{"label": "Teamworks: funding and acquisition", "url": "https://teamworks.com/en-gb/blog/from-the-whiteboard-to-the-roster"}, {"label": "Teamworks: investment announcement", "url": "https://teamworks.com/blog/teamworks-raises-390m-and-acquires-synergy-sports"}]
+  },
+  "company_status": "private",
+  "website": "https://teamworks.com"
+}
