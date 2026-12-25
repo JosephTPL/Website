@@ -1,0 +1,29 @@
+{
+  "slug": "legora",
+  "name": "Legora",
+  "status": "Draft",
+  "sector": "Enterprise Software & Business Services",
+  "summary": "Legora develops AI software for legal professionals. It announced a $550 million Series E at an $8.8 billion post-money valuation in October 2026.",
+  "overview": "<p>Legora develops AI software for legal professionals.</p>",
+  "as_of": "2026-10-21",
+  "facts": [{"label": "Latest financing", "value": "$550M Series E", "note": "Led by Atreides Management at an $8.8B post-money valuation.", "source": "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"}],
+  "latest_round": "October 2026: $550M Series E at $8.8B post-money",
+  "directory_notes": ["Legal AI"],
+  "bull_case": "Legal teams may increasingly adopt AI tools for professional workflows.",
+  "bear_case": "The company faces competition and demanding legal reliability requirements.",
+  "intelligence": {
+    "kicker": "COMPANY INTELLIGENCE",
+    "location": "Stockholm and New York",
+    "status": "Private",
+    "description": "Legora develops AI software for legal professionals.",
+    "metrics": [{"value": "$8.8B", "label": "Latest valuation", "note": "October 2026 post-money"}, {"value": "$550M", "label": "Latest financing", "note": "Series E"}],
+    "company": ["Legora develops AI software for legal professionals. It announced a $550 million Series E led by Atreides Management in October 2026."],
+    "why_it_matters": "Legal AI is a test of enterprise adoption in a field where accuracy and trust are essential.",
+    "changed": [{"date": "Oct 2026", "text": "Announced a $550M Series E at an $8.8B post-money valuation."}],
+    "takeaways": ["Atreides Management led the Series E.", "The round valued Legora at $8.8B post-money."],
+    "quick_facts": [["Focus", "Legal AI"], ["Public status", "Private"]],
+    "sources": [{"label": "Legora: Series E announcement", "url": "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"}]
+  },
+  "company_status": "private",
+  "website": "https://legora.com"
+}
