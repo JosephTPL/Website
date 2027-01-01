@@ -1,0 +1,36 @@
+{
+  "slug": "robbyant",
+  "name": "Robbyant",
+  "status": "Draft",
+  "sector": "AI & Machine Learning",
+  "summary": "Robbyant, an AI company founded by Ant Group, announced a 6 billion yuan Series A financing in December 2026.",
+  "overview": "<p>Robbyant develops AI foundation models for robots and other embodied systems.</p>",
+  "as_of": "2026-12-29",
+  "facts": [
+    {
+      "label": "Latest financing",
+      "value": "¥6B Series A",
+      "note": "Robbyant said more than 20 strategic and financial investors participated.",
+      "source": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+    }
+  ],
+  "latest_round": "December 2026: ¥6B Series A",
+  "directory_notes": ["Embodied AI"],
+  "bull_case": "Foundation models for robots could find demand as embodied AI is deployed commercially.",
+  "bear_case": "Commercial adoption and deployment of embodied AI remain uncertain.",
+  "intelligence": {
+    "kicker": "COMPANY INTELLIGENCE",
+    "status": "Private",
+    "description": "Robbyant develops AI foundation models for embodied systems.",
+    "metrics": [
+      {"value": "¥6B", "label": "Latest financing", "note": "Series A, December 2026"}
+    ],
+    "company": ["Robbyant, founded by Ant Group, develops foundation models for embodied AI. It said the Series A funding would support model development and commercial deployment."],
+    "why_it_matters": "The financing illustrates investor interest in the software layer for robotics and embodied AI.",
+    "changed": [{"date": "Dec 2026", "text": "Announced a ¥6B Series A with more than 20 strategic and financial investors."}],
+    "takeaways": ["Robbyant was founded by Ant Group.", "The company announced a ¥6B Series A in December 2026."],
+    "quick_facts": [["Focus", "Embodied AI"], ["Public status", "Private"]],
+    "sources": [{"label": "Reuters: Robbyant Series A", "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"}]
+  },
+  "company_status": "private"
+}
